@@ -12,4 +12,4 @@ dist/
 .turbo
 build/
 coverage/
-public/audio/*.mp3
+public/audio/slide-*.mp3
